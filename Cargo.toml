@@ -1,6 +1,18 @@
 [package]
-name = "rusted-realms"
+name = "rusted_realms"
 version = "0.1.0"
 edition = "2024"
+authors = ["TheMrFoxMan"]
+description = "A MUD-inspired text adventure game written in Rust"
+license = "MIT"
+repository = "https://github.com/themrfoxman/rusted-realms"
 
 [dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rand = "0.8"
+colored = "2.0"
+crossterm = "0.27"
+
+[profile.release]
+opt-level = 3
